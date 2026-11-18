@@ -13,4 +13,12 @@
     </None>
   </ItemGroup>
 
+	<ItemGroup>
+		<Compile Remove="MiniRadar.Tests\**" />
+		<None Remove="MiniRadar.Tests\**" />
+	</ItemGroup>
+	
+	<ItemGroup>
+		<InternalsVisibleTo Include="MiniRadar.Tests" />
+	</ItemGroup>
 </Project>
